@@ -35,7 +35,7 @@ keywords:
   - A Safe Bet
 preferred-citation:
   type: article
-  title: "Translating Evidence into Design: A Safe Bet—The design process and outcomes for a Tailored Online Responsible Gambling Intervention Framework"
+  title: "Translating evidence into design: A Safe Bet—the design process and outcomes for a tailored online responsible gambling intervention framework"
   authors:
     - family-names: Galvin
       given-names: Harriet R.
@@ -57,4 +57,10 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0003-4730-7838"
       affiliation: "Erasmus University Rotterdam"
   journal: "International Gambling Studies"
-  status: in-press
+  publisher:
+    name: "Routledge"
+  year: 2026
+  date-published: "2026-12-09"
+  doi: "10.1080/14459795.2026.2771415"
+  url: "https://doi.org/10.1080/14459795.2026.2771415"
+  status: advance-online
