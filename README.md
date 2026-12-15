@@ -6,7 +6,7 @@ Development of the A Safe Bet framework: a scoping review and structured taxonom
 
 Part of [A Safe Bet](https://github.com/a-safe-bet-research), a research programme on player-tailored responsible gambling led by Erasmus University Rotterdam and the University of Amsterdam.
 
-**Status:** accepted for publication in *International Gambling Studies* (25 November 2026). 
+**Status:** published in *International Gambling Studies* (accepted 25 November 2026; published online 9 December 2026; open access). Article DOI: https://doi.org/10.1080/14459795.2026.2771415
 
 ## Preregistration
 
@@ -18,7 +18,7 @@ None at present.
 
 ## Publication
 
-Galvin, H. R., Snippe, L., Wohl, M. J. A., Wiers, R. W., & Boffo, M. (in press). Translating Evidence into Design: A Safe Bet—The design process and outcomes for a Tailored Online Responsible Gambling Intervention Framework. *International Gambling Studies*. DOI to be added on publication.
+Galvin, H. R., Snippe, L., Wohl, M. J. A., Wiers, R. W., & Boffo, M. (2026). Translating evidence into design: A Safe Bet—the design process and outcomes for a tailored online responsible gambling intervention framework. *International Gambling Studies*. Advance online publication. https://doi.org/10.1080/14459795.2026.2771415
 
 ## Repository contents
 
@@ -32,7 +32,7 @@ The numbered subfolders match the Open Science Framework deposit cited in the ma
 | `materials/04_rg_intervention_framework/` | The Responsible Gambling Intervention Framework (210 tools across 15 domains), its codebook, framework-to-architecture translation |
 | `materials/05_implementation_architectures/` | UK and Netherlands implementation architectures, architecture codebook, architecture methodology |
 | `code/` | No scripts are deposited for this study |
-| `outputs/` | Main-text figures and tables as accepted |
+| `outputs/` | Main-text figures and tables as accepted for publication |
 
 ## Data availability
 
