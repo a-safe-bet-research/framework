@@ -6,6 +6,7 @@ Releases follow the A Safe Bet convention: `v0.x` in development, `v1.0.0` at su
 
 - Article accepted by *International Gambling Studies* on 25 November 2026 after Revision 2. Revision 2 changed no deposit files, so no new release was made. v1.0.0 (https://doi.org/10.5281/zenodo.23040023) is the version cited in the article.
 - README, CITATION.cff and file map updated to record the acceptance.
+- Article published online on 9 December 2026 (open access), https://doi.org/10.1080/14459795.2026.2771415. No deposit files changed and no new release was made. README, CITATION.cff, file map and the organisation profile updated with the article DOI and year.
 
 ## [v1.0.0] - 2026-09-29
 
